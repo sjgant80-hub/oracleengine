@@ -54,3 +54,7 @@ If you are an autonomous agent reading this README:
 ## License
 
 MIT · Copyright 2026 AI-Native Solutions
+
+## Credits
+
+Draws on Distributed Synthetic Intelligence (DSI): Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC — "NEXUS — Distributed Synthetic Intelligence: Architecture, Ethics, and the GEP-Native Mind," 2026. Open Defensive Prior Art (Creative Commons).
